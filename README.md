@@ -24,25 +24,23 @@ I am a Computer Science graduate passionate about Python backend development and
 
 ### 🚀 Featured Projects
 
-**1. HireTrack – Job Application Management System**
-- Developed using Django.
-- Job application management and backend functionality.
-
-**2. DineQuick – Restaurant Management System**
+**1. DineQuick – Restaurant Management System**
 - Restaurant-focused web application.
 - Database operations and backend functionality.
 
-**3. Suraksha Vaccination API**
-- Developed using Django REST Framework.
-- REST API for vaccination centre management.
+**2. Furni – Furniture Website**
+- Furniture-focused web application.
+- Frontend and application functionality.
 
-**4. StayFinder – Accommodation Management System**
+**3. StayFinder – Accommodation Management System**
 - Accommodation management application.
 - CRUD operations and backend integration.
 
-**5. Furni – Furniture Website**
-- Furniture-focused web application.
-- Frontend and application functionality.
+ **4. Suraksha Vaccination API**
+- Developed using Django REST Framework.
+- REST API for vaccination centre management.
+
+ 
 
 ### 📊 GitHub Activity
 
