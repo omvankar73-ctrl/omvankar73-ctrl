@@ -36,12 +36,6 @@ I am a Computer Science graduate passionate about Python backend development and
 - Accommodation management application.
 - CRUD operations and backend integration.
 
- **4. Suraksha Vaccination API**
-- Developed using Django REST Framework.
-- REST API for vaccination centre management.
-
- 
-
 ### 📊 GitHub Activity
 
 - Actively building Python and Django projects.
